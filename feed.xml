@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Tue, 01 Dec 2026 06:07:39 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:05:55 -0500</lastBuildDate>
+
+
+    <item>
+      <title>次に困らない手がかりを置く朝</title>
+      <description>米国の記録公開法案とバージニアビーチの市民講座、京都の年末交通。冬巡業、ドジャース、更年期相談の三行メモ、文脈で学ぶ漢字をやさしく整理します。</description>
+      <content:encoded><![CDATA[<p>米国の記録公開法案とバージニアビーチの市民講座、京都の年末交通。冬巡業、ドジャース、更年期相談の三行メモ、文脈で学ぶ漢字をやさしく整理します。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-02</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 06:05:55 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-02/episode.mp3" length="11181933" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>15:32</itunes:duration>
+      <itunes:episode>148</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
