@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Thu, 03 Dec 2026 06:27:32 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:23:58 -0500</lastBuildDate>
+
+
+    <item>
+      <title>数字を急がず、使える手がかりを選ぶ朝</title>
+      <description>米国の新しい許認可法、バージニアビーチの海岸閉鎖と市のデジタル窓口、京都の交通安全計画、相撲とドジャース、更年期アプリの見極め方、日本語の新文庫をやさしく整理します。</description>
+      <content:encoded><![CDATA[<p>米国の新しい許認可法、バージニアビーチの海岸閉鎖と市のデジタル窓口、京都の交通安全計画、相撲とドジャース、更年期アプリの見極め方、日本語の新文庫をやさしく整理します。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-04</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 06:23:58 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-04/episode.mp3" length="11659725" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>16:12</itunes:duration>
+      <itunes:episode>150</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
