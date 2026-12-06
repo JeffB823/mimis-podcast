@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Sat, 05 Dec 2026 06:09:45 -0500</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:21:39 -0500</lastBuildDate>
+
+
+    <item>
+      <title>決まる前に、確かな一つを置く朝</title>
+      <description>米国の政府資金交渉、バージニアビーチの霧と雨、京都の行幸行列。大相撲とドジャース、更年期相談の二列メモ、漢字練習帳の選び方をやさしく整理します。</description>
+      <content:encoded><![CDATA[<p>米国の政府資金交渉、バージニアビーチの霧と雨、京都の行幸行列。大相撲とドジャース、更年期相談の二列メモ、漢字練習帳の選び方をやさしく整理します。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-06</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 06:21:39 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-06/episode.mp3" length="11702637" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>16:15</itunes:duration>
+      <itunes:episode>152</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
