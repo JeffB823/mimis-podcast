@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Sun, 06 Dec 2026 06:21:39 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 06:11:43 -0500</lastBuildDate>
+
+
+    <item>
+      <title>数字より、守りたい動きを先に置く朝</title>
+      <description>米国の金利決定の見方、バージニアビーチの急な気温差、京都の防災会議。冬巡業とドジャース、GLP-1系薬と筋肉・骨、日本の四季で学ぶ新刊をやさしく整理します。</description>
+      <content:encoded><![CDATA[<p>米国の金利決定の見方、バージニアビーチの急な気温差、京都の防災会議。冬巡業とドジャース、GLP-1系薬と筋肉・骨、日本の四季で学ぶ新刊をやさしく整理します。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-07</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 06:11:43 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-07/episode.mp3" length="11618253" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>16:08</itunes:duration>
+      <itunes:episode>153</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
