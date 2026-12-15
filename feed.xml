@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Mon, 14 Dec 2026 06:19:27 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:16:42 -0500</lastBuildDate>
+
+
+    <item>
+      <title>数字を命令にしない朝</title>
+      <description>米国の里親支援法案、ローズモント道路調査、京都のすぐき文化。平塚の冬巡業とMLB交渉、更年期ホルモン療法を見直す四行、日本語学習書の新情報をやさしく整理します。</description>
+      <content:encoded><![CDATA[<p>米国の里親支援法案、ローズモント道路調査、京都のすぐき文化。平塚の冬巡業とMLB交渉、更年期ホルモン療法を見直す四行、日本語学習書の新情報をやさしく整理します。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-15</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 06:16:42 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-15/episode.mp3" length="11691981" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>16:14</itunes:duration>
+      <itunes:episode>161</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
