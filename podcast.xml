@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Tue, 15 Dec 2026 06:16:42 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:12:25 -0500</lastBuildDate>
+
+
+    <item>
+      <title>知らせを、ひとつの確認に変える朝</title>
+      <description>米国フードバンクへの歴史的寄付、バージニアビーチの全面再開、京都のエスカレーター安全策。蓮田の冬巡業とドジャース、早い閉経と脳の研究、日本語の敬語近刊をやさしく整理します。</description>
+      <content:encoded><![CDATA[<p>米国フードバンクへの歴史的寄付、バージニアビーチの全面再開、京都のエスカレーター安全策。蓮田の冬巡業とドジャース、早い閉経と脳の研究、日本語の敬語近刊をやさしく整理します。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-16</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 06:12:25 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-16/episode.mp3" length="11583405" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>16:05</itunes:duration>
+      <itunes:episode>162</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
