@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Wed, 16 Dec 2026 06:12:25 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:04:17 -0500</lastBuildDate>
+
+
+    <item>
+      <title>次に連絡する場所を決める朝</title>
+      <description>米国の法案拒否、バージニアビーチの節水、京都のオンライン申請。相撲とドジャース、貼り薬を切らす前の確認、日本語学習書の見方をやさしく整理します。</description>
+      <content:encoded><![CDATA[<p>米国の法案拒否、バージニアビーチの節水、京都のオンライン申請。相撲とドジャース、貼り薬を切らす前の確認、日本語学習書の見方をやさしく整理します。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-17</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 06:04:17 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-17/episode.mp3" length="11718477" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>16:16</itunes:duration>
+      <itunes:episode>163</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
