@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Sun, 20 Dec 2026 06:13:14 -0500</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:09:14 -0500</lastBuildDate>
+
+
+    <item>
+      <title>足元の障りを一つどける朝</title>
+      <description>米国のAI半導体輸出法案、バージニアビーチの公聴会、京都の鏡餅寄贈。一月場所の新番付とドジャース、骨と転倒予防、伝わるやさしい日本語を整えます。</description>
+      <content:encoded><![CDATA[<p>米国のAI半導体輸出法案、バージニアビーチの公聴会、京都の鏡餅寄贈。一月場所の新番付とドジャース、骨と転倒予防、伝わるやさしい日本語を整えます。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-21</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 06:09:14 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-21/episode.mp3" length="11501037" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>15:58</itunes:duration>
+      <itunes:episode>167</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
