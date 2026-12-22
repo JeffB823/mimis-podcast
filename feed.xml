@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 06:09:14 -0500</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 06:12:00 -0500</lastBuildDate>
+
+
+    <item>
+      <title>決まったことの先に、次の一つを見る朝</title>
+      <description>米国のAI半導体法案の下院通過、バージニアビーチの休日予定、京都の新しいケアルーム。相撲とドジャース、眠りの記録、職場の敬語をやさしく整えます。</description>
+      <content:encoded><![CDATA[<p>米国のAI半導体法案の下院通過、バージニアビーチの休日予定、京都の新しいケアルーム。相撲とドジャース、眠りの記録、職場の敬語をやさしく整えます。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-22</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 06:12:00 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-22/episode.mp3" length="11488653" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>15:57</itunes:duration>
+      <itunes:episode>168</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
