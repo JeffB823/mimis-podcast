@@ -23,7 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Fri, 25 Dec 2026 06:08:24 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:11:40 -0500</lastBuildDate>
+
+
+    <item>
+      <title>一つ先の確認を置く朝</title>
+      <description>米国が関わった停戦後のウクライナ情勢、バージニアビーチの土曜収集、京都の大雪。相撲とドジャース、肝臓研究の読み方、日本語学習の新刊をやさしく整えます。</description>
+      <content:encoded><![CDATA[<p>米国が関わった停戦後のウクライナ情勢、バージニアビーチの土曜収集、京都の大雪。相撲とドジャース、肝臓研究の読み方、日本語学習の新刊をやさしく整えます。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-26</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 06:11:40 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-26/episode.mp3" length="11514573" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>15:59</itunes:duration>
+      <itunes:episode>172</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
 
     <item>
