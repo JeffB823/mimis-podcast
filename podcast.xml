@@ -23,8 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 06:03:42 -0500</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 06:05:08 -0500</lastBuildDate>
 
+
+    <item>
+      <title>コートの下に、もうひと工夫</title>
+      <description>ロサンゼルスの年越し行事中止、バージニアビーチの風、京都・護王神社の授与所の時間。大相撲とドジャースの観戦談に続き、更年期のほてりに備える重ね着と、会話の中の「ちょっと」を取り上げます。</description>
+      <content:encoded><![CDATA[<p>ロサンゼルスの年越し行事中止、バージニアビーチの風、京都・護王神社の授与所の時間。大相撲とドジャースの観戦談に続き、更年期のほてりに備える重ね着と、会話の中の「ちょっと」を取り上げます。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-30</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 06:05:08 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-30/episode.mp3" length="11200941" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>15:33</itunes:duration>
+      <itunes:episode>176</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
     <item>
       <title>帰りを急がなくていい朝</title>
