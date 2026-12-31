@@ -23,8 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Wed, 30 Dec 2026 06:05:08 -0500</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 06:10:34 -0500</lastBuildDate>
 
+
+    <item>
+      <title>お餅は、顔を見てから焼くしね</title>
+      <description>ルート66の歴史街道指定、バージニアビーチの冷え込み、京都の元日の雪と鉄道情報。相撲の恩返しとドジャースの記録をたどり、更年期の尿もれの伝え方と、日本語で次の約束をする練習をお届けします。</description>
+      <content:encoded><![CDATA[<p>ルート66の歴史街道指定、バージニアビーチの冷え込み、京都の元日の雪と鉄道情報。相撲の恩返しとドジャースの記録をたどり、更年期の尿もれの伝え方と、日本語で次の約束をする練習をお届けします。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2026-12-31</link>
+      <guid isPermaLink="false">mimis-podcast-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 06:10:34 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2026-12-31/episode.mp3" length="10894509" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>15:08</itunes:duration>
+      <itunes:episode>177</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
     <item>
       <title>コートの下に、もうひと工夫</title>
