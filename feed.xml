@@ -23,8 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Thu, 31 Dec 2026 06:10:34 -0500</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:01:50 -0500</lastBuildDate>
 
+
+    <item>
+      <title>私が休む日に、好きな色を</title>
+      <description>米国の中国車規制とバージニアビーチの振替収集、京都の初詣から、初場所前のラジオとドジャースの名捕手へ。更年期の乾燥を相談する一行と、「休」の字で誘うひと休みをお届けします。</description>
+      <content:encoded><![CDATA[<p>米国の中国車規制とバージニアビーチの振替収集、京都の初詣から、初場所前のラジオとドジャースの名捕手へ。更年期の乾燥を相談する一行と、「休」の字で誘うひと休みをお届けします。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2027-01-01</link>
+      <guid isPermaLink="false">mimis-podcast-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 06:01:50 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2027-01-01/episode.mp3" length="11713869" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>16:16</itunes:duration>
+      <itunes:episode>178</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
     <item>
       <title>お餅は、顔を見てから焼くしね</title>

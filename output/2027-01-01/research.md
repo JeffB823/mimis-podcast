@@ -1,0 +1,11 @@
+# 2027-01-01 • 178
+
+Editorial window December 31, 2026 05:56 through January 1, 2027 05:56 EST (19:56 JST). Reviewed episode 177. Kyoto coverage moves from forecast to observed shrine visits. Other topics changed. Effective dates and background are distinguished from new reporting.
+
+- [Associated Press](https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d), Dec 31, 08:02 EST, indexed wire excerpts. Trump signed Chinese vehicle restrictions, 15 years with possible five-year extensions by commerce secretary on national security grounds. No prediction on parts or prices.
+- [Virginia Beach municipal notice](https://virginiabeach.gov/), effective Jan 1. Most city facilities closed, Friday city trash and recycling move to Saturday Jan 2. Rolling banner, original posting time unknown.
+- [京都新聞 市内 headlines](https://www.kyoto-np.co.jp/list/corporate/price_navi/list/corporate/about), Jan 1 JST. Strong north wind and cold rain, families praying for health at Kyoto city shrines. Headline only, no crowd estimates.
+- [日本相撲協会 media listings](https://www.sumo.or.jp/) Dec 31 JST, posting hour unclear. NHK Radio 1 Jan 3 15:05–16:55 JST. [Official ticket calendar](https://sumo.pia.jp/sumo01.jsp) Jan 10–24 Ryogoku Kokugikan. No new competitive result claimed.
+- [Dodgers feature](https://www.mlb.com/dodgers/news/dodgers-all-time-single-season-team), dated Dec 31 on team news page. Historical catcher comparison, Campanella 1953 41 HR 142 RBI, Piazza 1997 40 HR .362. Offseason, no new game.
+- No qualifying new clinical evidence located. Office on Women’s Health [menopause treatment](https://womenshealth.gov/menopause/menopause-treatment), [sexuality](https://womenshealth.gov/menopause/menopause-and-sexuality), [douching](https://womenshealth.gov/a-z-topics/douching), [symptoms](https://womenshealth.gov/menopause/menopause-symptoms-and-relief). Moisturizers vs water-based lubricant, local estrogen with clinician, avoid internal washing. [NIH NCCIH](https://www.nccih.nih.gov/health/detoxes-and-cleanses-what-you-need-to-know) lack of compelling detox evidence and laxative dehydration risk.
+- No new review verified. [スリーエーネットワーク](https://www.3anet.co.jp/minnanonihongo_dai3pan.html) lists みんなの日本語 初級Ⅱ 第３版 漢字練習帳 for Dec 28, 2026 as planned only. Original 休 exercise, not an excerpt.
