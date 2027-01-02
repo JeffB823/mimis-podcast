@@ -23,8 +23,24 @@
       <title>Mimi&apos;s Podcast</title>
       <link>https://jeffb823.github.io/mimis-podcast/</link>
     </image>
-    <lastBuildDate>Fri, 01 Jan 2027 06:01:50 -0500</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:07:32 -0500</lastBuildDate>
 
+
+    <item>
+      <title>しまい忘れた、ひとつの器</title>
+      <description>米国とイスラエルのイラン攻撃、バージニアビーチの家賃支援の手続き、京都で開幕した魯山人展。大の里の初稽古とドジャース傘下の内野手の移籍に続き、冬のほてりに備える重ね着と、質問から始める日本語作文を紹介します。</description>
+      <content:encoded><![CDATA[<p>米国とイスラエルのイラン攻撃、バージニアビーチの家賃支援の手続き、京都で開幕した魯山人展。大の里の初稽古とドジャース傘下の内野手の移籍に続き、冬のほてりに備える重ね着と、質問から始める日本語作文を紹介します。</p>]]></content:encoded>
+      <link>https://jeffb823.github.io/mimis-podcast/#episode-2027-01-02</link>
+      <guid isPermaLink="false">mimis-podcast-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 06:07:32 -0500</pubDate>
+      <enclosure url="https://jeffb823.github.io/mimis-podcast/output/2027-01-02/episode.mp3" length="10857069" type="audio/mpeg"/>
+      <itunes:author>Mimi</itunes:author>
+      <itunes:duration>15:05</itunes:duration>
+      <itunes:episode>179</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:image href="https://jeffb823.github.io/mimis-podcast/artwork/mimis-podcast-cover-3000.jpg"/>
+    </item>
 
     <item>
       <title>私が休む日に、好きな色を</title>
